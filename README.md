@@ -4,6 +4,21 @@
 ## Project Overview
 This project focuses on presenting student performance data through visualizations using Python. The aim is to understand patterns and relationships between study habits, attendance, assignments, and student marks.
 
+## Dataset Information
+
+- Total Records: 100 students
+- Total Columns: 5
+- Features:
+  - Student_ID
+  - Study_Hours
+  - Attendance_Percent
+  - Assignments_Completed
+  - Marks
+
+Missing values were identified during data inspection.
+A separate cleaned dataset was created for visualization.
+The original dataset was preserved.
+
 ## Objectives
 - Transform data into visual formats.
 - Create charts using Matplotlib and Seaborn.
@@ -26,6 +41,11 @@ This project focuses on presenting student performance data through visualizatio
 4. Assignments vs Average Marks
 5. Study Group Performance
 6. Student Performance Dashboard
+
+## Dashboard Preview
+
+![Student Performance Dashboard](visualizations/06_student_performance_dashboard.png)
+
 
 ## Project Structure
 - dataset/ – Contains the student dataset.
